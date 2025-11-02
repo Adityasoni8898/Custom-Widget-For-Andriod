@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/app_widget_description"
+    android:initialKeyguardLayout="@layout/my_nothing_widget"
+    android:initialLayout="@layout/my_nothing_widget"
+
+    android:targetCellWidth="1"
+    android:targetCellHeight="1"
+
+    android:minWidth="20dp"
+    android:minHeight="20dp"
+    android:maxResizeWidth="300dp"
+    android:maxResizeHeight="300dp"
+
+    android:padding="0dp"
+
+    android:previewImage="@drawable/example_appwidget_preview"
+    android:previewLayout="@layout/my_nothing_widget"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:updatePeriodMillis="86400000" />
